@@ -219,7 +219,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 1px)}
     column-gap:clamp(36px,4.6vw,68px);align-items:start;
   }
   .project-body > *{grid-column:2}
-  .project-body > .shot{grid-column:1;grid-row:1 / span 6;margin:0;min-height:360px}
+  .project-body > .shot{grid-column:1;grid-row:1 / span 7;margin:0;min-height:360px}
 }
 .shot{
   position:relative;overflow:hidden;display:flex;align-items:center;padding:8% 7%;
@@ -484,9 +484,20 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 1px)}
 .skill-picks button[aria-pressed=true]::before{width:9px;height:5px;transform:translateY(-1px) rotate(-45deg);border:solid #afa0ff;border-width:0 0 2px 2px;background:none;margin-right:2px}
 .skill-picks button:hover{border-color:var(--acc)}
 .demo-foot{border-top:1px solid #ffffff17;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:.83rem;min-height:62px;line-height:1.45}
-.demo-foot a,.source-link{color:var(--acc);text-decoration:none;white-space:nowrap}
-.source-link{margin-left:auto;display:inline-flex;align-items:center;font-size:.85rem;letter-spacing:0;text-transform:none;min-height:40px}
-.source-link:hover,.demo-foot a:hover{text-decoration:underline}
+.demo-links,.project-links{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.demo-links{flex:none}
+.demo-links a{color:var(--acc);white-space:nowrap;text-decoration:none}
+.demo-links a:first-child{color:var(--acc2)}
+.demo-links a:hover{text-decoration:underline}
+.project-links{margin-top:20px;gap:10px}
+.project-links a{font-size:.9rem;min-height:44px;padding:9px 16px}
+@media(max-width:480px),(min-width:821px) and (max-width:1040px){
+  .demo-foot{flex-wrap:wrap;gap:0;padding-top:10px}
+  .demo-links{width:100%;justify-content:space-between}
+}
+@media(max-width:355px){
+  .project-links a{padding-inline:11px;font-size:.82rem}
+}
 .quote-intro{padding-top:var(--pad)}
 .quote-intro h2{margin-bottom:8px}
 .routing{display:grid;grid-template-columns:43% 17% 40%;align-items:center;flex:1;min-height:144px;padding-block:18px}
@@ -674,7 +685,10 @@ body{isolation:isolate}
             </div>
             <div class="demo-foot">
               <output id="matchStatus" aria-live="polite" aria-atomic="true"></output>
-              <a href="https://github.com/saivenkatakrishna13/AI_Job_Portal/blob/main/backend/services/aiService.js#L452" target="_blank" rel="noopener noreferrer" aria-label="View job matching code on GitHub">View code ↗</a>
+              <div class="demo-links">
+                <a href="https://ai-job-portal-sigma-dun.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Live demo of Smart Job Portal">Live demo ↗</a>
+                <a href="https://github.com/saivenkatakrishna13/AI_Job_Portal/blob/main/backend/services/aiService.js#L452" target="_blank" rel="noopener noreferrer" aria-label="View job matching code on GitHub">View code ↗</a>
+              </div>
             </div>
           </div>
           <div id="quoteDemo" class="demo" hidden>
@@ -698,7 +712,10 @@ body{isolation:isolate}
             </div>
             <div class="demo-foot">
               <output id="quoteStatus" aria-live="polite" aria-atomic="true"></output>
-              <a href="https://github.com/saivenkatakrishna13/AI_Investment_Agent/blob/main/backend/routes/researchRoutes.js#L160" target="_blank" rel="noopener noreferrer" aria-label="View quote fallback code on GitHub">View code ↗</a>
+              <div class="demo-links">
+                <a href="https://ai-investment-agent-q5k8.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Live demo of AI Investment Research Agent">Live demo ↗</a>
+                <a href="https://github.com/saivenkatakrishna13/AI_Investment_Agent/blob/main/backend/routes/researchRoutes.js#L160" target="_blank" rel="noopener noreferrer" aria-label="View quote fallback code on GitHub">View code ↗</a>
+              </div>
             </div>
           </div>
         </div>
@@ -718,7 +735,7 @@ body{isolation:isolate}
       <!-- 01 -->
       <article class="project" aria-labelledby="p1-title">
         <div class="project-body" data-reveal>
-          <p class="project-kicker"><span class="num">01</span><span>September 2026</span><a class="source-link" href="https://github.com/saivenkatakrishna13/AI_Job_Portal" target="_blank" rel="noopener noreferrer">Source code ↗</a></p>
+          <p class="project-kicker"><span class="num">01</span><span>September 2026</span></p>
           <h3 id="p1-title">AI-Powered Smart Job Portal</h3>
           <p class="project-summary">Candidates can compare a résumé with a role and practice interview questions. Recruiters can review matches and track each application.</p>
           <figure class="shot">
@@ -732,6 +749,10 @@ body{isolation:isolate}
           <ul class="stack" aria-label="Stack">
             <li>React.js</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>JWT</li><li>Cloudinary</li><li>Groq</li>
           </ul>
+          <div class="project-links">
+            <a class="btn primary" href="https://ai-job-portal-sigma-dun.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Live demo of Smart Job Portal">Live demo ↗</a>
+            <a class="btn" href="https://github.com/saivenkatakrishna13/AI_Job_Portal" target="_blank" rel="noopener noreferrer" aria-label="Source code for Smart Job Portal">Source code ↗</a>
+          </div>
           <details class="how">
             <summary>How it works</summary>
             <div class="how-body">
@@ -750,7 +771,7 @@ body{isolation:isolate}
       <!-- 02 -->
       <article class="project" aria-labelledby="p2-title">
         <div class="project-body" data-reveal>
-          <p class="project-kicker"><span class="num">02</span><span>June 2026</span><a class="source-link" href="https://github.com/saivenkatakrishna13/AI_Investment_Agent" target="_blank" rel="noopener noreferrer">Source code ↗</a></p>
+          <p class="project-kicker"><span class="num">02</span><span>June 2026</span></p>
           <h3 id="p2-title">AI Investment Research Agent</h3>
           <p class="project-summary">A ticker search brings together company fundamentals, market quotes, and news sentiment in a research brief with risks and a confidence score.</p>
           <figure class="shot">
@@ -764,6 +785,10 @@ body{isolation:isolate}
           <ul class="stack" aria-label="Stack">
             <li>React (Vite)</li><li>Node.js</li><li>Express.js</li><li>NVIDIA NIM</li><li>Finnhub</li><li>Alpha Vantage</li><li>NewsAPI</li>
           </ul>
+          <div class="project-links">
+            <a class="btn primary" href="https://ai-investment-agent-q5k8.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Live demo of AI Investment Research Agent">Live demo ↗</a>
+            <a class="btn" href="https://github.com/saivenkatakrishna13/AI_Investment_Agent" target="_blank" rel="noopener noreferrer" aria-label="Source code for AI Investment Research Agent">Source code ↗</a>
+          </div>
           <details class="how">
             <summary>How it works</summary>
             <div class="how-body">
